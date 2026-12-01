@@ -1,6 +1,6 @@
 # formatos-layout
 
-[![Formatos de video](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Formatos de video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formatos-layout/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ formatos-layout es un catálogo de formatos de video para quien graba con un pre
 
 ## 📖 Guía de uso
 
-Guía completa, con los 20 ejemplos en video: **https://linnoff88-dev.github.io/
+Guía completa, con los 20 ejemplos en video: **https://linnoff88-dev.github.io/arckhe-formatos-layout/
 
 ## Los formatos
 

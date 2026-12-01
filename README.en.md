@@ -1,6 +1,6 @@
 # formatos-layout
 
-[![Video formats](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Video formats](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formatos-layout/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ formatos-layout is a catalog of video formats for people who record with a prese
 
 ## 📖 User guide
 
-Full guide, with the 20 video examples: **https://linnoff88-dev.github.io/
+Full guide, with the 20 video examples: **https://linnoff88-dev.github.io/arckhe-formatos-layout/
 
 ## The formats
 
