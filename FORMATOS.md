@@ -99,5 +99,5 @@ Levantamento no código dos projetos de vídeo do ARCKHÉ em 15/10/2026. As vari
 ## De onde veio
 
 Os formatos Largo, Canto (9:16) e Faixa já rodavam no motor do
-[eventosextremospub](https://github.com/linnoff88-dev/eventosextremospub) (`motor/compor_avatar.sh`). Aula, Metade, Invertido, Pergunta e Empilhado reproduzem layouts do explicavideos, r7e, finviral e promoavatar; Personagem vem do ugc-agente. Os outros foram
+[eventosextremospub](https://github.com/linnoff88-dev/arckhe-eventosextremospub) (`motor/compor_avatar.sh`). Aula, Metade, Invertido, Pergunta e Empilhado reproduzem layouts do explicavideos, r7e, finviral e promoavatar; Personagem vem do ugc-agente. Os outros foram
 criados aqui. As demonstrações usam, cada uma, um evento diferente dos [shorts do Eventos Extremos](https://www.youtube.com/@eventosextremos-ARCKHÉ/shorts) (cena + avatar do Nei pelo estúdio HeyGen). A lista de qual ediçêo e trecho vai em cada formato está em `lib/demos.sh`, que refaz os 20 demos, os pôsteres e as imagens da tabela.

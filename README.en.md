@@ -1,6 +1,6 @@
 # formatos-layout
 
-[![Video formats](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formatos-layout/
+[![Video formats](https://linnoff88-dev.github.io/arckhe-formatos-layout/guia/)](https://linnoff88-dev.github.io/arckhe-formatos-layout/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
