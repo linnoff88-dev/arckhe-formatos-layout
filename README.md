@@ -1,6 +1,6 @@
 # formatos-layout
 
-[![Formatos de vídeo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formatos-layout/guia/index.html)
+[![Formatos de vídeo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formatos-layout/guia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O formatos-layout é um catálogo de formatos de vídeo para quem grava com um a
 
 ## 📖 Guia de uso
 
-Guia completo, com os 20 exemplos em vídeo: **https://linnoff88-dev.github.io/arckhe-formatos-layout/guia/**
+Guia completo, com os 20 exemplos em vídeo: **https://linnoff88-dev.github.io/arckhe-formatos-layout/guia/guia/**
 
 ## Os formatos
 
